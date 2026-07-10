@@ -1,0 +1,5 @@
+names:
+  0: koloni
+path: baktericount/train
+train: image
+val: image

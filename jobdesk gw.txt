@@ -1,0 +1,10 @@
+https://ai-service.skillsgap-ai.my.id/docs#/
+
+
+tugas gw mau membuat output fast API didokumentasikan via swagger 
+yang dipanggil adalah hasil gambar plus stringnya, kemudian pada stringnya ada penjelasan mengenai berapa confidentnya misal 0,7
+bukan hasil modelnya seperti best.pt atau last.pt yang dibuat fast API, tetapi hasil seperti diatas yaitu output setelah training dan statistik dan curvanya hasil train dipanggil secara terpisah
+untuk curve hasilnya, maksud dari parameternya itu apa, dan bagaimana cara bacanya 
+jangan lupa untuk melakukan training pada modelnya
+
+ini link swagger gw : http://localhost:8000/docs#/
